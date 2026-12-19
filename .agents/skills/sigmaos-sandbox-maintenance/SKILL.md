@@ -1,6 +1,6 @@
 ---
 name: sigmaos-sandbox-maintenance
-description: Maintain SigmaOS-sandbox (sigmaos): SigmaOS sigmaos-sandbox component
+description: "Maintain SigmaOS-sandbox (sigmaos): SigmaOS sigmaos-sandbox component"
 ---
 
 # SigmaOS-sandbox Maintenance & Parity Skill
