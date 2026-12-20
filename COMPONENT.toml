@@ -4,7 +4,7 @@ kind = "component"
 version = "0.1.0"
 license = "GPL-3.0-or-later"
 id = "sigmaos-sandbox"
-description = "SigmaOS sigmaos-sandbox component"
+description = "SigmaOS sandbox manager"
 
 [component.metadata]
 category = "sigmaos"
