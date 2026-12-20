@@ -1,6 +1,6 @@
 # SigmaOS-sandbox
 
-SigmaOS sigmaos-sandbox component
+SigmaOS sandbox manager.
 
 ## Overview
 
