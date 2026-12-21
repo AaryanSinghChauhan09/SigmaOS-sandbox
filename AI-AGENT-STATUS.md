@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-sandbox
 - **Description:** SigmaOS sandbox manager
-- **Implementation:** Rust crate — 2 source file(s), ~330 LOC
+- **Implementation:** Rust — 2 source file(s), ~330 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs(component): replace templated COMPONENT.toml description with real component description (2026-12-20)
