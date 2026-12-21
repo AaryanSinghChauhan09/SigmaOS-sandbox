@@ -10,3 +10,6 @@ description = "SigmaOS sandbox manager"
 category = "sigmaos"
 branch = "main"
 docs = "github-wiki"
+
+[maturity]
+status = "implemented"
