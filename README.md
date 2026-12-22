@@ -1,19 +1,34 @@
 # SigmaOS-sandbox
 
-SigmaOS component: **sandbox**.
+> SigmaOS sandbox manager
 
-## Overview
-Sandbox manager for SigmaOS.
+Manages sandboxed application environments — namespace/cgroup-isolated
+execution profiles for untrusted or under-privileged workloads.
 
-## Commands
+## Details
 
-`sigmaos-sandbox` — Sandbox manager.
+- **Kind:** binary (`sigmaos_sandbox`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
-- add/list/remove/run/path
-- State persists under `$XDG_STATE_HOME/sigmaos/`.
+## Build & Test
+
+```sh
+cargo build --release
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## Usage
+
+```sh
+sigmaos-sandbox <add|list|remove|run> [name] [path]
+sigmaos-sandbox --help
+```
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-containers](https://github.com/AaryanSinghChauhan09/SigmaOS-containers)
+- [SigmaOS-firewall](https://github.com/AaryanSinghChauhan09/SigmaOS-firewall)
