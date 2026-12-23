@@ -16,4 +16,4 @@ provides = ["sigmaos-sandbox"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
