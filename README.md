@@ -30,5 +30,5 @@ sigmaos-sandbox --help
 
 ## See Also
 
-- [SigmaOS-containers](https://github.com/AaryanSinghChauhan09/SigmaOS-containers)
+- [SigmaOS-container-runtime](https://github.com/AaryanSinghChauhan09/SigmaOS-container-runtime)
 - [SigmaOS-firewall](https://github.com/AaryanSinghChauhan09/SigmaOS-firewall)
